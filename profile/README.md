@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/IcedTea-PVP/.github/main/profile/banner.svg" alt="IcedTea PVP banner" width="100%"/>
+  <img src="https://raw.githubusercontent.com/IcedTea-PVP/.github/main/profile/logo.png" alt="IcedTea PVP" width="640"/>
 </p>
 
 <h1 align="center">IcedTea PVP</h1>
