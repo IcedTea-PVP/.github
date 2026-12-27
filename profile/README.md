@@ -11,17 +11,3 @@
 ### About the Project
 
 IcedTea PVP is a **player versus player** server for FiveM. We strip the framework down to what fights need, and build the rest ourselves.
-
-### What We Build
-
-| | Project | Description |
-|---|---------|-------------|
-| 🛡️ | **Safe Zones** | Protected areas where nobody can fight, with a combat lock at the edge |
-| 🏪 | **Interactions** | Shops, teleporters, stashes, rentals and garages, placed in game |
-| 💀 | **Death System** | Loot, carry and revive bodies, then respawn at the nearest safe zone |
-
-### Built With
-
-[Qbox](https://github.com/Qbox-project) • [Overextended](https://github.com/overextended) • [FiveM](https://fivem.net/)
-
-<p align="center">🚧 In development</p>
