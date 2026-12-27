@@ -4,13 +4,13 @@
 
 <h1 align="center">IcedTea PVP</h1>
 
-<p align="center">A FiveM PVP server built on Qbox. No grind, no roleplay, just fights.</p>
+<p align="center">A FiveM server built on Qbox</p>
 
 ---
 
 ### About the Project
 
-IcedTea PVP is a **player versus player** server for FiveM. We strip the framework down to what fights need, and build the rest ourselves: everything is placed in game, checked by the server and made to be fast.
+IcedTea PVP is a **player versus player** server for FiveM. We strip the framework down to what fights need, and build the rest ourselves.
 
 ### What We Build
 
